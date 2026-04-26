@@ -1,0 +1,5 @@
+Felix Alvarado,Coca cola 2.5 Lt,50,23,1150,80.5,1069.5,1
+Maria Perez,Margarina ,20,2.5,50,0,50,2
+Pablo Orosco,Galletas,30,1.5,45,0,45,3
+Fabiola Saez,Harina,70,15.75,1102.5,77.175,1025.33,1
+Jose Castro,Leche,5,250,1250,62.5,1187.5,2
